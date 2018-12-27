@@ -10,7 +10,7 @@ Serve Angular project: -- "ng serve -o"
 
 | Version   |
 |---|
-| <a href="#1.02">1.01</a><br/> |
+| <a href="#1.02">1.02</a><br/> |
 | <a href="#1.01">1.01</a><br/> |
 | <a href="#1.0">1.0</a><br/> |
 
