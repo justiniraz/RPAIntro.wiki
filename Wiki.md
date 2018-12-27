@@ -10,11 +10,25 @@ Serve Angular project: -- "ng serve -o"
 
 | Version   |
 |---|
+| <a href="#1.02">1.01</a><br/> |
 | <a href="#1.01">1.01</a><br/> |
 | <a href="#1.0">1.0</a><br/> |
 
+<a id="1.02"></a>
+## 12-27-2018, Version 1.02 (Current), @Justin Irazabal
+### Notable Changes
+
+* **login authentication**:
+  - added the ability to create a session with log in / log out and register new users using HttpInterceptor
+* **updated tests**:
+  - enabled the selenium tests to now register and then log in
+
+### Bugs
+* **Chrome Test**:
+  - Chrome tests (with selenium) still work about 75% of the time while Firefox works 100%
+
 <a id="1.01"></a>
-## 12-26-2018, Version 1.01 (Current), @Justin Irazabal
+## 12-26-2018, Version 1.01, @Justin Irazabal
 ### Notable Changes
 
 * **csv integration**:
