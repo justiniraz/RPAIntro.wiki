@@ -10,12 +10,24 @@ Serve Angular project: -- "ng serve -o"
 
 | Version   |
 |---|
+| <a href="#1.03">1.03</a><br/> |
 | <a href="#1.02">1.02</a><br/> |
 | <a href="#1.01">1.01</a><br/> |
 | <a href="#1.0">1.0</a><br/> |
 
+<a id="1.03"></a>
+## 12-28-2018, Version 1.03 (Current), @Justin Irazabal
+### Notable Changes
+
+* **landing page updated**:
+  - added a feature which allows the user to view all currently registered users
+* **header updated**:
+  - updated header to only show "Dashboard" link if a user is logged in
+
+
+
 <a id="1.02"></a>
-## 12-27-2018, Version 1.02 (Current), @Justin Irazabal
+## 12-27-2018, Version 1.02, @Justin Irazabal
 ### Notable Changes
 
 * **login authentication**:
